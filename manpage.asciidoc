@@ -78,7 +78,7 @@ The configuration file of pegasocks is in json format, the outermost fields are 
 
 |*ssl.cert
 |string (path)
-|The crt file to use for ssl, for example: "/etc/ssl/ca-certificates.crt", "/usr/local/etc/openssl/cert.pem"
+|The crt file to use for ssl, for example: "/etc/ssl/ca-certificates.crt" or "/usr/local/etc/openssl/cert.pem"
 
 |*ssl.verify
 |boolean
